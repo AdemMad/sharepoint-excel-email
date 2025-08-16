@@ -1,0 +1,9 @@
+prod:
+  site_url: xxx
+  folder_url: xxx
+  archive_folder_url: xxx
+
+  sender_name: xxx
+  sender_email: xxx
+  smtp_host: xxx
+  smtp_port: xx
